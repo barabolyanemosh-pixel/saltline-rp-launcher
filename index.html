@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Saltline RP: скачать лаунчер</title>
+<meta name="description" content="Лаунчер Saltline RP: сервер Sunbeam для GTA V Legacy">
+<link rel="icon" href="icon.svg">
+<style>
+@font-face{font-family:Manrope;font-weight:200 800;src:url(manrope-latin-wght-normal.woff2) format('woff2')}
+@font-face{font-family:Manrope;font-weight:200 800;src:url(manrope-cyrillic-wght-normal.woff2) format('woff2');unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+:root{color-scheme:dark;--accent:#D6A65B;--text:#E8E5DE;--quiet:#A3AEB4;--line:#243642}
+*{box-sizing:border-box}
+body{margin:0;background:#0B1117;color:var(--text);font:500 17px/1.6 Manrope,'Segoe UI',sans-serif}
+.wrap{width:min(1000px,100% - 40px);margin:0 auto}
+header{position:relative;overflow:hidden;background:#121D26}
+header .wrap{position:relative;padding:72px 0 150px}
+h1{margin:0;font-size:clamp(48px,10vw,92px);line-height:1;letter-spacing:-.03em;font-weight:750}
+h1 span{color:var(--accent)}
+header p{max-width:34ch;margin:18px 0 30px;font-size:20px;text-wrap:pretty}
+.get{display:inline-block;padding:15px 34px;border-radius:8px;background:var(--accent);color:#17120A;font-weight:700;font-size:19px;text-decoration:none}
+.get:hover{background:#E4B872}
+:focus-visible{outline:3px solid var(--text);outline-offset:3px}
+.wrap small{display:block;margin-top:12px;color:var(--quiet);font-size:15px}
+.sky,.hills{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.sky{left:auto;right:0;width:900px}
+main{padding:48px 0 72px}
+h2{margin:0 0 14px;font-size:26px;line-height:1.25}
+ol{margin:0;padding-left:24px;max-width:62ch}
+li+li{margin-top:12px}
+.need{margin:0 0 44px;max-width:62ch}
+a{color:var(--accent)}
+.shot{display:block;width:100%;height:auto;margin:48px 0 0;border:1px solid var(--line);border-radius:10px}
+footer{border-top:1px solid var(--line);padding:22px 0 40px;color:var(--quiet);font-size:14px}
+@media(max-width:720px){header .wrap{padding:48px 0 230px}}
+</style>
+</head>
+<body>
+<header>
+  <svg class="sky" viewBox="0 0 900 420" preserveAspectRatio="xMaxYMax meet" aria-hidden="true"><circle cx="700" cy="330" r="96" fill="#D6A65B"/></svg>
+  <svg class="hills" viewBox="0 0 900 420" preserveAspectRatio="none" aria-hidden="true">
+    <path fill="#1B2B36" d="M0 360C70 340 120 332 190 342S320 374 420 368 600 340 690 340 800 352 900 360V420H0z"/>
+    <path fill="#0B1117" d="M0 398C90 376 170 374 260 388S430 412 520 398 680 374 760 386 860 402 900 396V420H0z"/>
+  </svg>
+  <div class="wrap">
+    <h1>Saltline <span>RP</span></h1>
+    <p>RolePlay в GTA V Legacy. Скачайте лаунчер и заходите на сервер Sunbeam.</p>
+    <a class="get" href="https://github.com/barabolyanemosh-pixel/saltline-rp-launcher/releases/latest/download/SaltlineRP.exe">Скачать лаунчер</a>
+    <small>Сервер ещё готовится к открытию: пока он выключен, лаунчер это покажет.</small>
+    <small>Для Windows 10 и 11, 98 МБ, версия 1.0.0. Устанавливать не нужно.</small>
+  </div>
+</header>
+<main class="wrap">
+  <h2>Что понадобится</h2>
+  <p class="need">Своя GTA V Legacy из Steam, Rockstar Games Launcher или Epic Games. GTA V Enhanced не подойдёт. Ещё нужен бесплатный <a href="https://fivem.net/" rel="noopener">FiveM</a>.</p>
+  <h2>Как начать играть</h2>
+  <ol>
+    <li>Установите FiveM с официального сайта и запустите его один раз.</li>
+    <li>Скачайте SaltlineRP.exe и откройте его. Окно появится через несколько секунд.</li>
+    <li>Если Windows покажет синее предупреждение, это потому, что у файла нет платной подписи. Если доверяете тому, кто дал вам эту ссылку, нажмите «Подробнее», затем «Выполнить в любом случае».</li>
+    <li>Лаунчер сам найдёт игру. Выберите сервер Sunbeam и нажмите «Играть».</li>
+  </ol>
+</main>
+<footer><div class="wrap">Проект не связан с Rockstar Games, Take-Two и Cfx.re.</div></footer>
+</body>
+</html>
