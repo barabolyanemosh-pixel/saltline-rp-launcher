@@ -1,5 +1,8 @@
 {
-  "server": null,
+  "server": {
+    "host": "sincerely-pat.tun.ply.gg",
+    "port": 21420
+  },
   "game": {
     "version": "0.2.261231.1810",
     "unpacked": 3135072403,
