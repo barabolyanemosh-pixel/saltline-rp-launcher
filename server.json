@@ -4,18 +4,18 @@
     "port": 21420
   },
   "game": {
-    "version": "0.2.270101.0043",
-    "unpacked": 3137469500,
+    "version": "0.2.270101.0149",
+    "unpacked": 3205153081,
     "parts": [
       {
-        "url": "https://github.com/barabolyanemosh-pixel/saltline-rp-launcher/releases/download/game-0.2.270101.0043/saltline-0.2.270101.0043-1.tar.gz",
+        "url": "https://github.com/barabolyanemosh-pixel/saltline-rp-launcher/releases/download/game-0.2.270101.0149/saltline-0.2.270101.0149-1.tar.gz",
         "size": 1899970560,
-        "sha256": "c0f57378286c2a6040fa1052bae4271669be115caad7d7e154b316dd70769c60"
+        "sha256": "2f787161a89e63bfd498ece42d1405123644fcd8af98f1cd2fe3ef0be3acf4bf"
       },
       {
-        "url": "https://github.com/barabolyanemosh-pixel/saltline-rp-launcher/releases/download/game-0.2.270101.0043/saltline-0.2.270101.0043-2.tar.gz",
-        "size": 886630400,
-        "sha256": "924bd7b895770a9150eface8f00b2b0cc1269e088b339e05320ab6681cd927b8"
+        "url": "https://github.com/barabolyanemosh-pixel/saltline-rp-launcher/releases/download/game-0.2.270101.0149/saltline-0.2.270101.0149-2.tar.gz",
+        "size": 953845760,
+        "sha256": "94510433b1e8325cb347b804cbe43607f92a084b726579bdddd0c2cd7f6df741"
       }
     ]
   },
